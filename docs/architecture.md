@@ -63,7 +63,7 @@ flowchart TD
 
 ---
 
-## Why "Fjord" & "Wormhole"? (The Lore)
+## Why "Fjord" & "Wormhole"?
 
 > **fjord** (`/fjɔːd/`) — *noun:* A deep, narrow inlet of the sea flanked by steep glacial cliffs, carved by ancient glaciers to form a sheltered waterway connecting the frozen interior with the open ocean.
 

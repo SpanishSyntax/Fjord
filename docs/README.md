@@ -13,7 +13,7 @@ Fjord (packaged and invoked as `wormhole` / `xdg-desktop-portal-wormhole`) serve
 
 ---
 
-## Why "Fjord" & "Wormhole"? (The Lore)
+## Why "Fjord" & "Wormhole"?
 
 > **fjord** (`/fjɔːd/`) — *noun:* A deep, narrow inlet of the sea flanked by steep glacial cliffs, carved by ancient glaciers to form a sheltered waterway connecting the frozen interior with the open ocean.
 
@@ -68,7 +68,7 @@ wormhole --file-chooser --title "Select Project Files"
   - [Verification & Daemon Status](getting-started.md#verification--daemon-status)
 - [Architecture & Design](architecture.md)
   - [System Architecture](architecture.md#system-architecture)
-  - [The Lore: Glacial Conduit](architecture.md#why-fjord--wormhole-the-lore)
+  - [The Lore: Glacial Conduit](architecture.md#why-fjord--wormhole)
   - [XDG Desktop Portal D-Bus Lifecycle](architecture.md#xdg-desktop-portal-d-bus-lifecycle)
   - [Wayland Protocols & Code Generation](architecture.md#wayland-protocols--code-generation)
   - [PipeWire Stream Node Architecture](architecture.md#pipewire-stream-node-architecture)

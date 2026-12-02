@@ -9,7 +9,7 @@
 
 - **Architecture & Design**
   - [System Architecture](architecture.md#system-architecture)
-  - [The Lore: Glacial Conduit](architecture.md#why-fjord--wormhole-the-lore)
+  - [The Lore: Glacial Conduit](architecture.md#why-fjord--wormhole)
   - [D-Bus Daemon & Request Lifecycle](architecture.md#xdg-desktop-portal-d-bus-lifecycle)
   - [Wayland Protocol Code Generation](architecture.md#wayland-protocols--code-generation)
   - [PipeWire Stream Node Architecture](architecture.md#pipewire-stream-node-architecture)
