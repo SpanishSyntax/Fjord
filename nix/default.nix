@@ -13,7 +13,7 @@
   grim,
 }:
 stdenv.mkDerivation (finalAttrs: {
-  pname = "fjord";
+  pname = "wormhole";
   version = "1.0.2";
 
   src = ./..;
@@ -45,12 +45,11 @@ stdenv.mkDerivation (finalAttrs: {
   postFixup = ''
     wrapProgram $out/bin/wormhole \
       --prefix PATH : ${lib.makeBinPath [ grim glib pipewire ]}
-    ln -sf wormhole $out/bin/fjord
   '';
 
   meta = with lib; {
     description = "Material 3 Expressive XDG Desktop Portal daemon & dialogs for Wayland and Hyprland";
-    homepage = "https://github.com/SpanishSyntax/Fjord";
+    homepage = "https://github.com/AstraSuite/Wormhole";
     license = licenses.gpl3Only;
     platforms = platforms.linux;
     mainProgram = "wormhole";
